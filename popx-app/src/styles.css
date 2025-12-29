@@ -19,6 +19,7 @@ body {
   background: #fff;
   padding: 24px;
   box-sizing: border-box;
+  overflow-y: auto; /* ✅ FIX: allow scroll inside phone */
 }
 
 /* Pages */
@@ -53,10 +54,12 @@ label {
 
 input {
   width: 100%;
+  max-width: 100%;
   padding: 12px;
   margin: 6px 0 14px;
   border: 1px solid #ccc;
   border-radius: 6px;
+  box-sizing: border-box; /* ✅ FIX */
 }
 
 /* Buttons */
